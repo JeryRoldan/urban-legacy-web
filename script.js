@@ -4,7 +4,7 @@
 
 // Cambia por tu número de WhatsApp en formato internacional
 // Perú: 51 + número (sin + ni espacios)
-const WHATSAPP_NUMBER = "51999999999";
+const WHATSAPP_NUMBER = "51921584279";
 
 // ===============================
 // UTILIDADES
